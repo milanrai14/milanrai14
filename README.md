@@ -1,8 +1,8 @@
 <div align="center" style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh;">
  
-# Hi, I'm Milan Rai 
+# Milan Rai | AI Engineer
  
-### Aspiring AI Engineer | LLM Applications & RAG Systems
+### LLM Applications · RAG Systems · AI Agents · Backend Engineering
 
 I design and build AI-powered applications using Python, LangChain, and FastAPI, specializing in LLM integrations, Retrieval-Augmented Generation (RAG) pipelines, and production-ready APIs. My experience spans OpenAI, Anthropic, Google Gemini, Hugging Face, and Ollama. I am committed to continuous learning and openly document my progress through hands-on projects.
 
