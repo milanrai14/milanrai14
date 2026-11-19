@@ -1,6 +1,6 @@
 <div align="center" style="display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh;">
  
-# Milan Rai | AI Engineer
+# Milan Rai 
  
 ### LLM Applications · RAG Systems · AI Agents · Backend Engineering
 
