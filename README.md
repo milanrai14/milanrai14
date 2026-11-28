@@ -4,7 +4,7 @@
  
 ### LLM Applications · RAG Systems · AI Agents · Backend Engineering
 
-I design and build AI-powered applications using Python, LangChain, LangGraph, LangSmith, and FastAPI, specializing in LLM integrations, Retrieval-Augmented Generation (RAG), agentic AI systems, AI agents, workflow orchestration, observability, and production-ready APIs. My experience spans OpenAI, Anthropic, Google Gemini, Hugging Face, and Ollama. I focus on building practical AI solutions through hands-on projects, continuous learning, and documenting my development journey.
+Focused on **AI Engineering, LLM Application Development, RAG Systems, and Agentic AI**. Proficient in Python, LangChain, LangGraph, and MCP, with expertise in developing intelligent AI agents, LLM-powered applications, and orchestrating complex AI workflows. Skilled in building scalable backend systems and APIs using FastAPI, integrating models from OpenAI, Anthropic, Google Gemini, Hugging Face, and Ollama.
 
 **Learning Day By Day!!**
 
