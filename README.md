@@ -4,7 +4,7 @@
  
 ### LLM Applications · RAG Systems · AI Agents · Backend Engineering
 
-Focused on **AI Engineering and Backend Engineering**, specializing in LLM Application Development, RAG Systems, and Agentic AI. Proficient in Python, FastAPI, LangChain, LangGraph, and MCP, with expertise in building intelligent AI agents, LLM-powered applications, scalable backend APIs, and orchestrating AI workflows. Experienced in integrating models from OpenAI, Anthropic, Google Gemini, Hugging Face, and Ollama.
+Building intelligent applications with Python, FastAPI, LangChain, LangGraph, and MCP. Focused on LLM integration, retrieval-augmented generation, AI agents, workflow orchestration, and scalable backend development.
 
 **Learning Day By Day!!**
 
