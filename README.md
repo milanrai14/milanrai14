@@ -52,4 +52,3 @@ Building intelligent applications and scalable software systems using Python, Fa
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=milanrai14&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 ---
 </div>
-![Committers.top Badge](https://user-badge.committers.top/nepal/milanrai14.svg)](https://user-badge.committers.top/nepal/milanrai14)
