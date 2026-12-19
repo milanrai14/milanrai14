@@ -4,7 +4,7 @@
  
 ### LLM Applications · RAG Systems · AI Agents · Backend Engineering
 
-Building intelligent applications with Python, FastAPI, LangChain, LangGraph, and MCP. Focused on LLM integration, retrieval-augmented generation, AI agents, workflow orchestration, and scalable backend development.
+Building intelligent applications and scalable software systems using Python, FastAPI, LangChain, LangGraph, and MCP. Focused on LLM integration, Generative AI, RAG systems, AI agents, workflow orchestration, backend engineering, software architecture, and system design, with an emphasis on developing reliable and scalable AI-powered solutions.
 
 **Learning Day By Day!!**
 
